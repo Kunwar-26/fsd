@@ -17,8 +17,8 @@ function subtract (a,b){
     return a-b
 }
 
-function calculate(a,b,operation){
-    return operation(a,b)
+function calculate(a,b){
+    return subtract(a,b)
 }
 
 console.log(calculate(5,4,subtract))
